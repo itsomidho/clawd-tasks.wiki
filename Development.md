@@ -3,7 +3,7 @@ claude plugin validate .
 claude plugin test .
 ```
 
-`docs/board.gif` is drawn by `python3 docs/board_gif.py docs/board.gif` (Pillow and the DejaVu fonts).
+`docs/board.gif` is a recording of a real session.
 
 To run your working copy instead of the installed one, start Claude Code with `claude --plugin-dir /path/to/clawd-tasks`; edits reload when a turn ends.
 
